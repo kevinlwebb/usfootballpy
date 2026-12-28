@@ -1,6 +1,14 @@
 # usfootballpy
 
+[![PyPI version](https://img.shields.io/pypi/v/usfootballpy.svg)](https://pypi.org/project/usfootballpy/)
+[![Python versions](https://img.shields.io/pypi/pyversions/usfootballpy.svg)](https://pypi.org/project/usfootballpy/)
+[![CI](https://github.com/kevinlwebb/usfootballpy/actions/workflows/ci.yml/badge.svg)](https://github.com/kevinlwebb/usfootballpy/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kevinlwebb/usfootballpy/blob/main/notebooks/quickstart.ipynb)
+
 Native Python client for US soccer (**MLS**, **NWSL**, **USL Championship**) play-by-play, shot-location, scoreboard, and standings data from ESPN's free public JSON endpoints — plus a US-soccer entity ID crosswalk bridging **ASA (`itscalledsoccer`) ↔ ESPN ↔ MLSPA ↔ Reep**.
+
+![usfootballpy Architecture & Verified 30-Club MLS Crosswalk](https://raw.githubusercontent.com/kevinlwebb/usfootballpy/main/assets/mls_crosswalk_preview.svg)
 
 Inspired by [`sportsdataverse/usfootballR`](https://github.com/sportsdataverse/usfootballR), built with zero required runtime dependencies (pure Python standard library `urllib` + `difflib`) and optional `pandas` DataFrame output.
 
@@ -8,10 +16,10 @@ Inspired by [`sportsdataverse/usfootballR`](https://github.com/sportsdataverse/u
 
 ```bash
 # Core package (zero third-party dependencies)
-pip install -e .
+pip install usfootballpy
 
 # With optional pandas DataFrame support
-pip install -e ".[pandas]"
+pip install "usfootballpy[pandas]"
 ```
 
 Requires **Python 3.10+**.
