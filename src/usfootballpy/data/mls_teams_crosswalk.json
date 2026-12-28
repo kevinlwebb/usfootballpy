@@ -10,11 +10,15 @@
       "abbr": "ATL",
       "conference": "Eastern",
       "espn_id": "18418",
-      "asa_id": "kaPT99xQOb",
-      "asa_id_verified": false,
+      "asa_id": "KAqBN0Vqbg",
+      "asa_id_verified": true,
       "mlspa_name": "Atlanta United",
       "reep_id": "atlanta-united-fc",
-      "aliases": ["Atlanta United", "Atlanta", "ATLUTD"]
+      "aliases": [
+        "Atlanta United",
+        "Atlanta",
+        "ATLUTD"
+      ]
     },
     {
       "canonical_id": "mls_atx",
@@ -22,11 +26,14 @@
       "abbr": "ATX",
       "conference": "Western",
       "espn_id": "20906",
-      "asa_id": "placeholder:atx",
-      "asa_id_verified": false,
+      "asa_id": "gpMOLwl5zy",
+      "asa_id_verified": true,
       "mlspa_name": "Austin FC",
       "reep_id": "austin-fc",
-      "aliases": ["Austin", "ATXFC"]
+      "aliases": [
+        "Austin",
+        "ATXFC"
+      ]
     },
     {
       "canonical_id": "mls_clt",
@@ -34,11 +41,14 @@
       "abbr": "CLT",
       "conference": "Eastern",
       "espn_id": "21300",
-      "asa_id": "placeholder:clt",
-      "asa_id_verified": false,
+      "asa_id": "NPqxKXZ59d",
+      "asa_id_verified": true,
       "mlspa_name": "Charlotte FC",
       "reep_id": "charlotte-fc",
-      "aliases": ["Charlotte", "CLTFC"]
+      "aliases": [
+        "Charlotte",
+        "CLTFC"
+      ]
     },
     {
       "canonical_id": "mls_chi",
@@ -46,11 +56,15 @@
       "abbr": "CHI",
       "conference": "Eastern",
       "espn_id": "182",
-      "asa_id": "placeholder:chi",
-      "asa_id_verified": false,
+      "asa_id": "X0Oq66zq6D",
+      "asa_id_verified": true,
       "mlspa_name": "Chicago Fire",
       "reep_id": "chicago-fire-fc",
-      "aliases": ["Chicago Fire", "Chicago", "CF97"]
+      "aliases": [
+        "Chicago Fire",
+        "Chicago",
+        "CF97"
+      ]
     },
     {
       "canonical_id": "mls_cin",
@@ -58,11 +72,14 @@
       "abbr": "CIN",
       "conference": "Eastern",
       "espn_id": "18267",
-      "asa_id": "placeholder:cin",
-      "asa_id_verified": false,
+      "asa_id": "NWMWlBK5lz",
+      "asa_id_verified": true,
       "mlspa_name": "FC Cincinnati",
       "reep_id": "fc-cincinnati",
-      "aliases": ["Cincinnati", "FCC"]
+      "aliases": [
+        "Cincinnati",
+        "FCC"
+      ]
     },
     {
       "canonical_id": "mls_col",
@@ -70,11 +87,14 @@
       "abbr": "COL",
       "conference": "Western",
       "espn_id": "184",
-      "asa_id": "placeholder:col",
-      "asa_id_verified": false,
+      "asa_id": "pzeQZ6xQKw",
+      "asa_id_verified": true,
       "mlspa_name": "Colorado Rapids",
       "reep_id": "colorado-rapids",
-      "aliases": ["Colorado", "Rapids"]
+      "aliases": [
+        "Colorado",
+        "Rapids"
+      ]
     },
     {
       "canonical_id": "mls_clb",
@@ -82,11 +102,15 @@
       "abbr": "CLB",
       "conference": "Eastern",
       "espn_id": "183",
-      "asa_id": "placeholder:clb",
-      "asa_id_verified": false,
+      "asa_id": "mvzqoLZQap",
+      "asa_id_verified": true,
       "mlspa_name": "Columbus Crew",
       "reep_id": "columbus-crew",
-      "aliases": ["Columbus Crew SC", "Columbus", "Crew"]
+      "aliases": [
+        "Columbus Crew SC",
+        "Columbus",
+        "Crew"
+      ]
     },
     {
       "canonical_id": "mls_dc",
@@ -94,11 +118,15 @@
       "abbr": "DC",
       "conference": "Eastern",
       "espn_id": "193",
-      "asa_id": "placeholder:dc",
-      "asa_id_verified": false,
+      "asa_id": "EKXMeX3Q64",
+      "asa_id_verified": true,
       "mlspa_name": "DC United",
       "reep_id": "dc-united",
-      "aliases": ["DC United", "D.C.", "DCU"]
+      "aliases": [
+        "DC United",
+        "D.C.",
+        "DCU"
+      ]
     },
     {
       "canonical_id": "mls_dal",
@@ -106,11 +134,14 @@
       "abbr": "DAL",
       "conference": "Western",
       "espn_id": "185",
-      "asa_id": "placeholder:dal",
-      "asa_id_verified": false,
+      "asa_id": "mKAqBBmqbg",
+      "asa_id_verified": true,
       "mlspa_name": "FC Dallas",
       "reep_id": "fc-dallas",
-      "aliases": ["Dallas", "FCD"]
+      "aliases": [
+        "Dallas",
+        "FCD"
+      ]
     },
     {
       "canonical_id": "mls_hou",
@@ -118,11 +149,15 @@
       "abbr": "HOU",
       "conference": "Western",
       "espn_id": "6077",
-      "asa_id": "placeholder:hou",
-      "asa_id_verified": false,
+      "asa_id": "YgOMngl5wN",
+      "asa_id_verified": true,
       "mlspa_name": "Houston Dynamo",
       "reep_id": "houston-dynamo-fc",
-      "aliases": ["Houston Dynamo", "Houston", "Dynamo"]
+      "aliases": [
+        "Houston Dynamo",
+        "Houston",
+        "Dynamo"
+      ]
     },
     {
       "canonical_id": "mls_mia",
@@ -130,11 +165,15 @@
       "abbr": "MIA",
       "conference": "Eastern",
       "espn_id": "20232",
-      "asa_id": "placeholder:mia",
-      "asa_id_verified": false,
+      "asa_id": "zeQZkL1MKw",
+      "asa_id_verified": true,
       "mlspa_name": "Inter Miami",
       "reep_id": "inter-miami-cf",
-      "aliases": ["Inter Miami", "Miami", "IMCF"]
+      "aliases": [
+        "Inter Miami",
+        "Miami",
+        "IMCF"
+      ]
     },
     {
       "canonical_id": "mls_la",
@@ -142,11 +181,15 @@
       "abbr": "LA",
       "conference": "Western",
       "espn_id": "187",
-      "asa_id": "placeholder:la",
-      "asa_id_verified": false,
+      "asa_id": "kaDQ0wRqEv",
+      "asa_id_verified": true,
       "mlspa_name": "LA Galaxy",
       "reep_id": "la-galaxy",
-      "aliases": ["Los Angeles Galaxy", "Galaxy", "LAG"]
+      "aliases": [
+        "Los Angeles Galaxy",
+        "Galaxy",
+        "LAG"
+      ]
     },
     {
       "canonical_id": "mls_lafc",
@@ -154,11 +197,14 @@
       "abbr": "LAFC",
       "conference": "Western",
       "espn_id": "18966",
-      "asa_id": "placeholder:lafc",
-      "asa_id_verified": false,
+      "asa_id": "eVq3ya6MWO",
+      "asa_id_verified": true,
       "mlspa_name": "LAFC",
       "reep_id": "los-angeles-fc",
-      "aliases": ["LAFC", "Los Angeles Football Club"]
+      "aliases": [
+        "LAFC",
+        "Los Angeles Football Club"
+      ]
     },
     {
       "canonical_id": "mls_min",
@@ -166,11 +212,16 @@
       "abbr": "MIN",
       "conference": "Western",
       "espn_id": "17362",
-      "asa_id": "placeholder:min",
-      "asa_id_verified": false,
+      "asa_id": "kRQand1MKZ",
+      "asa_id_verified": true,
       "mlspa_name": "Minnesota United",
       "reep_id": "minnesota-united-fc",
-      "aliases": ["Minnesota United", "Minnesota", "MNUFC", "Loons"]
+      "aliases": [
+        "Minnesota United",
+        "Minnesota",
+        "MNUFC",
+        "Loons"
+      ]
     },
     {
       "canonical_id": "mls_mtl",
@@ -178,11 +229,16 @@
       "abbr": "MTL",
       "conference": "Eastern",
       "espn_id": "9720",
-      "asa_id": "placeholder:mtl",
-      "asa_id_verified": false,
+      "asa_id": "APk5LGOMOW",
+      "asa_id_verified": true,
       "mlspa_name": "CF Montreal",
       "reep_id": "cf-montreal",
-      "aliases": ["CF Montreal", "Montreal", "Montréal", "Montreal Impact"]
+      "aliases": [
+        "CF Montreal",
+        "Montreal",
+        "Montréal",
+        "Montreal Impact"
+      ]
     },
     {
       "canonical_id": "mls_nsh",
@@ -190,11 +246,14 @@
       "abbr": "NSH",
       "conference": "Eastern",
       "espn_id": "18986",
-      "asa_id": "placeholder:nsh",
-      "asa_id_verified": false,
+      "asa_id": "vzqoOgNqap",
+      "asa_id_verified": true,
       "mlspa_name": "Nashville SC",
       "reep_id": "nashville-sc",
-      "aliases": ["Nashville", "NSC"]
+      "aliases": [
+        "Nashville",
+        "NSC"
+      ]
     },
     {
       "canonical_id": "mls_ne",
@@ -202,11 +261,16 @@
       "abbr": "NE",
       "conference": "Eastern",
       "espn_id": "189",
-      "asa_id": "placeholder:ne",
-      "asa_id_verified": false,
+      "asa_id": "19vQ2095K6",
+      "asa_id_verified": true,
       "mlspa_name": "New England Revolution",
       "reep_id": "new-england-revolution",
-      "aliases": ["New England", "Revolution", "NER", "Revs"]
+      "aliases": [
+        "New England",
+        "Revolution",
+        "NER",
+        "Revs"
+      ]
     },
     {
       "canonical_id": "mls_nyc",
@@ -214,11 +278,14 @@
       "abbr": "NYC",
       "conference": "Eastern",
       "espn_id": "17606",
-      "asa_id": "placeholder:nyc",
-      "asa_id_verified": false,
+      "asa_id": "Vj58weDM8n",
+      "asa_id_verified": true,
       "mlspa_name": "New York City FC",
       "reep_id": "new-york-city-fc",
-      "aliases": ["NYCFC", "New York City"]
+      "aliases": [
+        "NYCFC",
+        "New York City"
+      ]
     },
     {
       "canonical_id": "mls_rbny",
@@ -226,11 +293,15 @@
       "abbr": "RBNY",
       "conference": "Eastern",
       "espn_id": "190",
-      "asa_id": "placeholder:rbny",
-      "asa_id_verified": false,
+      "asa_id": "a2lqRX2Mr0",
+      "asa_id_verified": true,
       "mlspa_name": "New York Red Bulls",
       "reep_id": "new-york-red-bulls",
-      "aliases": ["NY Red Bulls", "NYRB", "Red Bulls"]
+      "aliases": [
+        "NY Red Bulls",
+        "NYRB",
+        "Red Bulls"
+      ]
     },
     {
       "canonical_id": "mls_orl",
@@ -238,11 +309,15 @@
       "abbr": "ORL",
       "conference": "Eastern",
       "espn_id": "12011",
-      "asa_id": "placeholder:orl",
-      "asa_id_verified": false,
+      "asa_id": "jYQJ8EW5GR",
+      "asa_id_verified": true,
       "mlspa_name": "Orlando City SC",
       "reep_id": "orlando-city-sc",
-      "aliases": ["Orlando City", "Orlando", "OCSC"]
+      "aliases": [
+        "Orlando City",
+        "Orlando",
+        "OCSC"
+      ]
     },
     {
       "canonical_id": "mls_phi",
@@ -250,11 +325,15 @@
       "abbr": "PHI",
       "conference": "Eastern",
       "espn_id": "10739",
-      "asa_id": "placeholder:phi",
-      "asa_id_verified": false,
+      "asa_id": "9z5k7Yg5A3",
+      "asa_id_verified": true,
       "mlspa_name": "Philadelphia Union",
       "reep_id": "philadelphia-union",
-      "aliases": ["Philadelphia", "Union", "PHL"]
+      "aliases": [
+        "Philadelphia",
+        "Union",
+        "PHL"
+      ]
     },
     {
       "canonical_id": "mls_por",
@@ -262,11 +341,15 @@
       "abbr": "POR",
       "conference": "Western",
       "espn_id": "9723",
-      "asa_id": "placeholder:por",
-      "asa_id_verified": false,
+      "asa_id": "WBLMvYAQxe",
+      "asa_id_verified": true,
       "mlspa_name": "Portland Timbers",
       "reep_id": "portland-timbers",
-      "aliases": ["Portland", "Timbers", "PTFC"]
+      "aliases": [
+        "Portland",
+        "Timbers",
+        "PTFC"
+      ]
     },
     {
       "canonical_id": "mls_rsl",
@@ -274,11 +357,13 @@
       "abbr": "RSL",
       "conference": "Western",
       "espn_id": "4771",
-      "asa_id": "placeholder:rsl",
-      "asa_id_verified": false,
+      "asa_id": "a2lqR4JMr0",
+      "asa_id_verified": true,
       "mlspa_name": "Real Salt Lake",
       "reep_id": "real-salt-lake",
-      "aliases": ["Salt Lake"]
+      "aliases": [
+        "Salt Lake"
+      ]
     },
     {
       "canonical_id": "mls_sd",
@@ -286,11 +371,14 @@
       "abbr": "SD",
       "conference": "Western",
       "espn_id": "22529",
-      "asa_id": "placeholder:sd",
-      "asa_id_verified": false,
+      "asa_id": "zeQZBOzQKw",
+      "asa_id_verified": true,
       "mlspa_name": "San Diego FC",
       "reep_id": "san-diego-fc",
-      "aliases": ["San Diego", "SDFC"]
+      "aliases": [
+        "San Diego",
+        "SDFC"
+      ]
     },
     {
       "canonical_id": "mls_sj",
@@ -298,11 +386,16 @@
       "abbr": "SJ",
       "conference": "Western",
       "espn_id": "191",
-      "asa_id": "placeholder:sj",
-      "asa_id_verified": false,
+      "asa_id": "0KPqjA456v",
+      "asa_id_verified": true,
       "mlspa_name": "San Jose Earthquakes",
       "reep_id": "san-jose-earthquakes",
-      "aliases": ["San Jose", "Earthquakes", "Quakes", "SJE"]
+      "aliases": [
+        "San Jose",
+        "Earthquakes",
+        "Quakes",
+        "SJE"
+      ]
     },
     {
       "canonical_id": "mls_sea",
@@ -310,11 +403,16 @@
       "abbr": "SEA",
       "conference": "Western",
       "espn_id": "9726",
-      "asa_id": "placeholder:sea",
-      "asa_id_verified": false,
+      "asa_id": "jYQJ19EqGR",
+      "asa_id_verified": true,
       "mlspa_name": "Seattle Sounders FC",
       "reep_id": "seattle-sounders-fc",
-      "aliases": ["Seattle Sounders", "Seattle", "Sounders", "SSFC"]
+      "aliases": [
+        "Seattle Sounders",
+        "Seattle",
+        "Sounders",
+        "SSFC"
+      ]
     },
     {
       "canonical_id": "mls_skc",
@@ -322,11 +420,14 @@
       "abbr": "SKC",
       "conference": "Western",
       "espn_id": "186",
-      "asa_id": "placeholder:skc",
-      "asa_id_verified": false,
+      "asa_id": "Z2vQ1xlqrA",
+      "asa_id_verified": true,
       "mlspa_name": "Sporting Kansas City",
       "reep_id": "sporting-kansas-city",
-      "aliases": ["Sporting KC", "Kansas City"]
+      "aliases": [
+        "Sporting KC",
+        "Kansas City"
+      ]
     },
     {
       "canonical_id": "mls_stl",
@@ -334,11 +435,16 @@
       "abbr": "STL",
       "conference": "Western",
       "espn_id": "21812",
-      "asa_id": "placeholder:stl",
-      "asa_id_verified": false,
+      "asa_id": "wvq9B9wQWn",
+      "asa_id_verified": true,
       "mlspa_name": "St. Louis City SC",
       "reep_id": "st-louis-city-sc",
-      "aliases": ["St. Louis City", "St Louis CITY SC", "Saint Louis City SC", "CITY SC"]
+      "aliases": [
+        "St. Louis City",
+        "St Louis CITY SC",
+        "Saint Louis City SC",
+        "CITY SC"
+      ]
     },
     {
       "canonical_id": "mls_tor",
@@ -346,11 +452,14 @@
       "abbr": "TOR",
       "conference": "Eastern",
       "espn_id": "7318",
-      "asa_id": "placeholder:tor",
-      "asa_id_verified": false,
+      "asa_id": "kRQabn8MKZ",
+      "asa_id_verified": true,
       "mlspa_name": "Toronto FC",
       "reep_id": "toronto-fc",
-      "aliases": ["Toronto", "TFC"]
+      "aliases": [
+        "Toronto",
+        "TFC"
+      ]
     },
     {
       "canonical_id": "mls_van",
@@ -358,11 +467,16 @@
       "abbr": "VAN",
       "conference": "Western",
       "espn_id": "9727",
-      "asa_id": "placeholder:van",
-      "asa_id_verified": false,
+      "asa_id": "lgpMOvnQzy",
+      "asa_id_verified": true,
       "mlspa_name": "Vancouver Whitecaps",
       "reep_id": "vancouver-whitecaps-fc",
-      "aliases": ["Vancouver Whitecaps", "Vancouver", "Whitecaps", "VWFC"]
+      "aliases": [
+        "Vancouver Whitecaps",
+        "Vancouver",
+        "Whitecaps",
+        "VWFC"
+      ]
     }
   ]
 }

@@ -11,6 +11,7 @@ import hashlib
 import json
 import re
 import time
+from datetime import date, datetime, timedelta
 from pathlib import Path
 from typing import Any
 from urllib.error import HTTPError, URLError
@@ -80,6 +81,42 @@ def _parse_minute(clock_value: Any) -> int | None:
         return int(clock_value)
     match = _MINUTE_RE.search(str(clock_value))
     return int(match.group(1)) if match else None
+
+
+def _expand_espn_dates(dates: str | tuple[str, str] | list[str]) -> list[str]:
+    """Normalize a single date or date range into ESPN YYYYMMDD date strings.
+
+    ESPN's soccer scoreboard endpoint rejects ``YYYYMMDD-YYYYMMDD`` range
+    parameters with HTTP 400, so ranges are expanded into individual days.
+    """
+    if isinstance(dates, (tuple, list)):
+        if len(dates) != 2:
+            raise ValueError("Date range tuple/list must contain exactly (start, end).")
+        start_raw, end_raw = str(dates[0]), str(dates[1])
+    else:
+        raw = str(dates).strip()
+        if ":" in raw:
+            start_raw, end_raw = (part.strip() for part in raw.split(":", 1))
+        elif len(raw) == 17 and raw[8] == "-" and raw[:8].isdigit() and raw[9:].isdigit():
+            start_raw, end_raw = raw[:8], raw[9:]
+        elif len(raw) == 21 and raw[10] == "/" and raw[4] == "-":
+            start_raw, end_raw = raw.split("/", 1)
+        else:
+            cleaned = raw.replace("-", "")
+            if len(cleaned) == 8 and cleaned.isdigit():
+                return [cleaned]
+            return [raw]
+
+    start_d = date.fromisoformat(f"{start_raw.replace('-', '')[:4]}-{start_raw.replace('-', '')[4:6]}-{start_raw.replace('-', '')[6:8]}")
+    end_d = date.fromisoformat(f"{end_raw.replace('-', '')[:4]}-{end_raw.replace('-', '')[4:6]}-{end_raw.replace('-', '')[6:8]}")
+    if end_d < start_d:
+        raise ValueError(f"End date {end_d} is earlier than start date {start_d}.")
+    out: list[str] = []
+    cur = start_d
+    while cur <= end_d:
+        out.append(cur.strftime("%Y%m%d"))
+        cur += timedelta(days=1)
+    return out
 
 
 class ESPNClient:
@@ -186,16 +223,33 @@ class ESPNClient:
     def get_scoreboard(
         self,
         league: str = "usa.1",
-        dates: str | None = None,
+        dates: str | tuple[str, str] | None = None,
         *,
         as_df: bool = False,
     ) -> list[dict[str, Any]] | Any:
-        """Fetch and normalize ESPN scoreboard matches for a US soccer league."""
+        """Fetch and normalize ESPN scoreboard matches for a US soccer league.
+
+        Accepts a single date (``"20260221"`` or ``"2026-02-21"``) or a date
+        range (``"20260221-20260223"`` or ``("2026-02-21", "2026-02-23")``).
+        """
         slug = resolve_league_slug(league)
         url = f"{_SITE_API_BASE}/{slug}/scoreboard"
-        params = {"dates": dates} if dates else None
-        payload = self.fetch_json(url, params=params)
-        records = parse_scoreboard(payload, league=slug)
+        if not dates:
+            payload = self.fetch_json(url, params=None)
+            records = parse_scoreboard(payload, league=slug)
+        else:
+            day_list = _expand_espn_dates(dates)
+            seen: set[str] = set()
+            records = []
+            for day in day_list:
+                payload = self.fetch_json(url, params={"dates": day})
+                for rec in parse_scoreboard(payload, league=slug):
+                    eid = str(rec.get("event_id") or "")
+                    if eid and eid in seen:
+                        continue
+                    if eid:
+                        seen.add(eid)
+                    records.append(rec)
         return to_dataframe(records) if as_df else records
 
     def get_match_summary(
