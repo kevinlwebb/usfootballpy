@@ -1,0 +1,52 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "usfootballpy"
+version = "0.1.0"
+description = "Native Python client for US soccer (MLS, NWSL, USL) play-by-play data from ESPN and ASA/ESPN/MLSPA/Reep entity crosswalks."
+readme = "README.md"
+license = { file = "LICENSE" }
+authors = [
+    { name = "Kevin Webb" }
+]
+requires-python = ">=3.10"
+keywords = [
+    "soccer",
+    "football",
+    "mls",
+    "nwsl",
+    "usl",
+    "espn",
+    "analytics",
+    "sportsdataverse",
+    "crosswalk",
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Information Analysis",
+]
+dependencies = []
+
+[project.optional-dependencies]
+pandas = ["pandas>=1.5"]
+dev = ["pytest>=7.0"]
+
+[project.urls]
+Homepage = "https://github.com/kevinwebb/usfootballpy"
+Repository = "https://github.com/kevinwebb/usfootballpy"
+Issues = "https://github.com/kevinwebb/usfootballpy/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+usfootballpy = ["data/*.json"]
